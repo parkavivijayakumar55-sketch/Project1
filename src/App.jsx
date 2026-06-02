@@ -1,7 +1,7 @@
 // import React from 'react'
 import Index from './Component/Index'
 import Home from './Home'
-import MyRoutes from './MyRoutes'
+import MyRoutes from './routes/MyRoutes'
 import Log from './Component/log'
 import ListRendering from './ListRendering'
 
@@ -11,10 +11,11 @@ const App = () => {
     <>
 
 <MyRoutes></MyRoutes>
-<log></log>
+<Log></Log>
     {/* <Index/>
     <img/>
     <Home/> */}
+
     </>
   )
 }
